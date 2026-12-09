@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SnapLog — Before &amp; After PDF Reports for iOS</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0284c7;
+      --accent-soft: rgba(2, 132, 199, 0.12);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f8fafc;
+        --muted: #cbd5e1;
+        --border: #334155;
+        --accent: #38bdf8;
+        --accent-soft: rgba(56, 189, 248, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang TC", "Hiragino Sans", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 740px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 24px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      background: var(--accent-soft);
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.9rem; letter-spacing: -0.02em; }
+    p { margin: 0 0 14px; color: var(--muted); }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 22px 0;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    h2 { margin: 24px 0 8px; font-size: 1.15rem; }
+    ul { margin: 0 0 12px; padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">SnapLog for iOS</span>
+    <h1>SnapLog: Before &amp; After PDF</h1>
+    <p>
+      Turn messy job-site photos into clean, branded Before &amp; After A4 PDF reports in 30 seconds — 100% offline.
+      Built for contractors, cleaners, auto detailers, and property inspectors.
+    </p>
+
+    <div class="links">
+      <a class="btn primary" href="privacy.html">Privacy Policy / 私隱政策 / プライバシーポリシー</a>
+      <a class="btn" href="mailto:support@snaplog.app">Contact Support</a>
+    </div>
+
+    <h2>Support &amp; FAQ</h2>
+    <ul>
+      <li><strong>Offline First:</strong> All projects, photos, annotations, and signatures are stored privately on your iPhone or iPad.</li>
+      <li><strong>Restore Pro Purchases:</strong> Open <em>Settings → Subscription → Restore Purchases</em> inside SnapLog.</li>
+      <li><strong>Terms of Use:</strong> <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a></li>
+    </ul>
+  </main>
+</body>
+</html>
